@@ -1,8 +1,9 @@
 # Teo te lo explica
 
-> Guías prácticas y gratuitas en español de España, con datos y fuentes, para el día a día: apagón, derechos en una huelga, voto por correo y Black Friday. Teo es un personaje creado con inteligencia artificial; cada guía cita sus fuentes (RACE, OCU, BOE, Correos, organismos oficiales) y lleva la fecha de la situación.
+> Guías prácticas y gratuitas en español de España, con datos y fuentes, para el día a día: nómina 2027, apagón, derechos en una huelga, voto por correo y Black Friday. Teo es un personaje creado con inteligencia artificial; cada guía cita sus fuentes (RACE, OCU, BOE, Correos, organismos oficiales) y lleva la fecha de la situación.
 
 ## Guías
+- [Calculadora de nómina 2027](https://teoteloexplica.com/nomina.html): de bruto a neto con el salario mínimo de 2027 (1.286 € en 14 pagas) y la exención de IRPF.
 - [Kit de emergencia de 72 horas](https://teoteloexplica.com/apagon.html): qué tener en casa para aguantar 72 horas sin luz, agua ni internet, qué hacer hora a hora, el cuadro eléctrico y la radio de tu zona.
 - [Tus derechos en una huelga](https://teoteloexplica.com/huelga.html): qué puedes hacer, qué te descuentan, cómo avisar a tu empresa y qué pasa con los trenes.
 - [Voto por correo](https://teoteloexplica.com/voto.html): fechas y pasos para pedir y enviar el voto por correo en las elecciones generales del 29 de noviembre de 2026.
